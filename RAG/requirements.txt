@@ -1,0 +1,12 @@
+langchain
+langchain-community
+langchain-openai
+langchain-google-genai
+numpy
+youtube_transcript_api
+faiss-cpu
+tiktoken
+python-dotenv
+pypdf
+langchain-text-splitters
+langchain_nvidia_ai_endpoints

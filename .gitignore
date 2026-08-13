@@ -1,0 +1,13 @@
+.env
+*.faiss
+.pkl
+venv/
+.venv/
+__pycache_/
+*.py[cod]
+faiss_index/
+**/faiss_index/
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
+Thumbs.db
